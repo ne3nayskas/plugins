@@ -541,7 +541,7 @@
       id: 'ibizaglobal',
       title: 'Ibiza Global Radio',
       tooltip: 'House & Electronic',
-      stream: 'https://ibizaglobalradio.streaming-pro.com:8024/stream',
+      stream: 'https://listenssl.ibizaglobalradio.com:8024/stream',
       genre: [{ id: 'house', name: 'House' }]
     },
     {
